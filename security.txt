@@ -5,9 +5,9 @@
 # ────────────────────────────────────────────────
 
 Contact: mailto:domschke090379@icloud.com
-Encryption: https://protocol-zero.life/pgp.txt
-Acknowledgments: https://protocol-zero.life/humans.txt
-Canonical: https://protocol-zero.life/.well-known/security.txt
+Encryption: https://protokol-zero.de/pgp.txt
+Acknowledgments: https://protokol-zero.de/humans.txt
+Canonical: https://protokol-zero.de/.well-known/security.txt
 Preferred-Languages: de, en
 Expires: 2026-12-31T23:59:59Z
 
@@ -20,7 +20,7 @@ Nicht kommerziell, nicht manipulierbar, transparent verankert.
 
 # ────────────────────────────────────────────────
 # Integrity Mirrors:
-# https://protocol-zero.life/
+# https://protokol-zero.de/
 # https://protocol-zero.org/
 # https://protocol-zero-manifest.github.io/Protocol-Zero-Manifest/
 # https://doi.org/10.5281/zenodo.17486827
