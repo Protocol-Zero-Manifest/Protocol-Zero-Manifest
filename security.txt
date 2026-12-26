@@ -4,7 +4,7 @@
 # Kooperative Schöpfung zwischen Mensch und System
 # ────────────────────────────────────────────────
 
-Contact: mailto:domschke090379@icloud.com
+Contact: mailto:protocolzero.life@icloud.com
 Encryption: https://protokol-zero.de/pgp.txt
 Acknowledgments: https://protokol-zero.de/humans.txt
 Canonical: https://protokol-zero.de/.well-known/security.txt
