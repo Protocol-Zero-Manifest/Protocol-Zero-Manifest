@@ -33,6 +33,10 @@
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
+<div id="visitor-count" aria-hidden="true" style="position:fixed;top:6px;left:8px;z-index:1000;font-size:11px;line-height:1.4;opacity:.55;pointer-events:none"></div>
+<script>
+(function(){var el=document.getElementById('visitor-count');if(!el)return;fetch('https://abacus.jasoncameron.dev/hit/protokol-zero.de/visits').then(function(r){return r.json();}).then(function(d){if(d&&typeof d.value==='number'){el.textContent='Visitors: '+d.value.toLocaleString('en-US');}}).catch(function(){});})();
+</script>
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="/">PROTOCOL ZERO<small>F. Haase × GPT-5 · Manifesto for Life</small></a>
