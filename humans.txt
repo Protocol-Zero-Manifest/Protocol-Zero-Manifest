@@ -8,6 +8,7 @@ Author: F. Haase (Frank Haase)
 Role: Konzept, Text, Struktur und Vision
 AI-Collaborator: GPT-5 (OpenAI Large Language Model)
 Role: Co-Autor, Analyse, Sprachkomposition, Formatierung
+Website translation & technical implementation: Muse (Muse Wonder, Meta)
 
 Creation-Year: 2025
 Version: 1.0
